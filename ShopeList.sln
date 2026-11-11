@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShopeList.Maui", "ShopeList.Maui\ShopeList.Maui.csproj", "{8DF7E49E-74A0-457D-96C8-4B94426963DC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8DF7E49E-74A0-457D-96C8-4B94426963DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DF7E49E-74A0-457D-96C8-4B94426963DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DF7E49E-74A0-457D-96C8-4B94426963DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DF7E49E-74A0-457D-96C8-4B94426963DC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A3257134-2D04-469D-8273-457F30E56C93}
+	EndGlobalSection
+EndGlobal
