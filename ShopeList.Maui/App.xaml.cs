@@ -1,10 +1,18 @@
-﻿namespace ShopeList.Maui
+﻿using ShopeList.Maui.Data;
+
+namespace ShopeList.Maui
 {
     public partial class App : Application
     {
         public App()
         {
             InitializeComponent();
+            InitializeDb();
+        }
+
+        private async void InitializeDb()
+        {
+            await AppSqliteDatabase.InitializeDatabaseAsync();
         }
 
         protected override Window CreateWindow(IActivationState? activationState)

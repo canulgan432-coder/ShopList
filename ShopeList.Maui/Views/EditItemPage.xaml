@@ -11,6 +11,7 @@
     </ContentPage.BindingContext>
     
     
+    
     <Grid
         Padding="16">
         <VerticalStackLayout
@@ -20,19 +21,21 @@
                 Text="Nombre del Articulo"/>
 
             <Entry
+                Text="{Binding Path=Item.Nombre}"
                 Placeholder="Ejemplo:Manzanas"
                 BackgroundColor="WhiteSmoke"/>
             <Label
                 Text="Cantidad"/>
             <Entry
-                Text="1"
+               Text="{Binding Path=Item.Cantidad}"
                 BackgroundColor="WhiteSmoke"/>
             <HorizontalStackLayout
                 HorizontalOptions="End">
 
-                <CheckBox/>
+                <CheckBox BindingContext="{Binding Path=Item.Comprado}"/>
+                
                 <Label
-                     Text="Comprado"
+                    Text="Comprado"
                     VerticalOptions="Center"/>
             </HorizontalStackLayout>
            
